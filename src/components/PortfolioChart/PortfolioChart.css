@@ -5,12 +5,6 @@
     gap: 24px;
 }
 
-.content-right {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
 .card {
     background-color: var(--bg-card);
     border-radius: 14px;

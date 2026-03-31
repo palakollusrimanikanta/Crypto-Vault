@@ -58,3 +58,88 @@ body {
     min-height: 100vh;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
+
+@media (max-width: 1400px) {
+    .content-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .content-right {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .stat-card {
+        flex: 1;
+        min-width: calc(50% - 8px);
+    }
+
+    .transactions-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .watchlist-card {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 1200px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   Responsive - Tablet
+======================================== */
+@media (max-width: 1024px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    .header-right {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .header-search {
+        flex: 1;
+        min-width: 200px;
+    }
+
+    .header-search input {
+        width: 100%;
+    }
+
+    .bottom-row {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        min-width: 100%;
+    }
+
+    .transactions-row {
+        grid-template-columns: 1fr;
+    }
+
+    .watchlist-card {
+        grid-column: 1;
+    }
+}
+
+/* ========================================
+   Responsive - Mobile
+======================================== */
+@media (max-width: 640px) {
+    .user-info {
+        display: none;
+    }
+
+    .donut-chart-container {
+        flex-direction: column;
+    }
+}

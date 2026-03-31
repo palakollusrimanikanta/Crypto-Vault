@@ -1,0 +1,139 @@
+.movers-tabs {
+    display: flex;
+    gap: 6px;
+    background-color: var(--bg-primary);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.movers-tab {
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.movers-tab:hover {
+    color: var(--text-primary);
+}
+
+.movers-tab.active {
+    background: var(--accent-gradient);
+    color: #1c1c1e;
+}
+
+/* Movers List */
+.movers-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.mover-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.mover-item:last-child {
+    border-bottom: none;
+}
+
+.mover-rank {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    background-color: rgba(184, 115, 51, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent-copper);
+    flex-shrink: 0;
+}
+
+.mover-coin {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.mover-coin .coin-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 12px;
+    color: #fff;
+}
+
+.mover-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.mover-symbol {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.mover-data {
+    text-align: right;
+}
+
+.mover-price {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    display: block;
+    margin-bottom: 2px;
+}
+
+.mover-change {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.mover-change.positive {
+    color: var(--gain);
+}
+
+.mover-change.negative {
+    color: var(--loss);
+}
+
+.coin-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    color: #fff;
+}
+
+.coin-icon.btc { background: linear-gradient(135deg, #f7931a, #c77b15); }
+.coin-icon.eth { background: linear-gradient(135deg, #627eea, #4a5fc1); }
+.coin-icon.usdt { background: linear-gradient(135deg, #26a17b, #1a7a5c); }
+.coin-icon.bnb { background: linear-gradient(135deg, #f3ba2f, #c99a27); }
+.coin-icon.sol { background: linear-gradient(135deg, #9945ff, #14f195); }
+.coin-icon.xrp { background: linear-gradient(135deg, #23292f, #000000); }
+.coin-icon.ada { background: linear-gradient(135deg, #0033ad, #002276); }
+.coin-icon.doge { background: linear-gradient(135deg, #c3a634, #ba9f33); }
+.coin-icon.dot { background: linear-gradient(135deg, #e6007a, #c40068); }
+.coin-icon.matic { background: linear-gradient(135deg, #8247e5, #6b3bc4); }

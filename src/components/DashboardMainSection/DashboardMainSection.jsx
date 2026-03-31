@@ -2,6 +2,7 @@ import AssetPerformanceChart from "../AssetPerformanceChart/AssetPerformanceChar
 import BTCTradingCard from "../BTCTradingCard/BTCTradingCard";
 import DashboardBottom from "../DashboardBottom/DashboardBottom";
 import DashboardHeader from "../DashboardHeader/DashboardHeader";
+import DashboardRightSection from "../DashboardRightSection/DashboardRightSection";
 import ETHTradingCard from "../ETHTradingCard/ETHTradingCard";
 import MarketActivity from "../MarketActivity/MarketActivity";
 import PortfolioChart from "../PortfolioChart/PortfolioChart";
@@ -22,6 +23,8 @@ export default function DashboardMainSection() {
           <DashboardBottom />
           <MarketActivity />
         </div>
+        {/* Dashboard Right Section Cards */}
+        <DashboardRightSection />
       </div>
     </main>
   );
