@@ -1,15 +1,14 @@
+import DashboardHeaderLeft from "../DashboardHeaderLeft/DashboardHeaderLeft";
 import UserProfile from "../UserProfile/UserProfile";
 import "./DashboardHeader.css";
 
 export default function DashboardHeader() {
   return (
     <div className="header">
-      <div className="header-left">
-        <h1>Dashboard</h1>
-        <p className="header-subtitle">
-          Welcome back! Here's your portfolio overview.
-        </p>
-      </div>
+      <DashboardHeaderLeft
+        title="Dashboard"
+        description="Welcome back! Here's your portfolio overview."
+      />
       <div className="header-right">
         <div className="header-search">
           <svg

@@ -12,11 +12,6 @@
     margin-bottom: 4px;
 }
 
-.header-subtitle {
-    font-size: 15px;
-    color: var(--text-secondary);
-}
-
 .header-right {
     display: flex;
     align-items: center;
