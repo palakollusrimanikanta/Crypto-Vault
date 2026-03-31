@@ -1,0 +1,36 @@
+.main-content {
+    padding: 32px 40px;
+    overflow-y: auto;
+    transition: background-color 0.3s ease;
+}
+
+.main-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.main-content::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+.main-content::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, var(--accent-copper), var(--accent-copper-light));
+    border-radius: 10px;
+}
+
+.main-content {
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent-copper) var(--bg-primary);
+}
+
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.content-left {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}

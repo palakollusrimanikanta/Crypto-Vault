@@ -1,0 +1,38 @@
+.donut-chart-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 16px 0;
+}
+
+.donut-chart {
+    width: 120px;
+    height: 120px;
+    transform: rotate(-90deg);
+}
+
+.donut-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 25%;
+}
+
+.legend-dot.btc { background-color: #f7931a; }
+.legend-dot.eth { background-color: #627eea; }
+.legend-dot.usdt { background-color: #26a17b; }
+.legend-dot.other { background-color: #b87333; }
