@@ -2,6 +2,14 @@ import ActivityCard from "../ActivityCard/ActivityCard";
 import "./DashboardRightSection.css";
 
 export default function DashboardRightSection() {
+  const nameList = {
+    statPrimaryClassName: "stat-card",
+    statContentClassName: "stat-content",
+    statLabelClassName: "stat-label",
+    statValueClassName: "stat-value",
+    statChangeClassName: `stat-change`,
+  };
+
   return (
     <div className="content-right">
       <ActivityCard
@@ -10,6 +18,7 @@ export default function DashboardRightSection() {
         statValue="$84,254.32"
         statChange="+12.5% this month"
         statChangeStatus="positive"
+        classNameList={nameList}
       >
         <div className="stat-icon">
           <svg
@@ -31,6 +40,7 @@ export default function DashboardRightSection() {
         statValue="$12,847.00"
         statChange="+8.2% vs last week"
         statChangeStatus="positive"
+        classNameList={nameList}
       >
         <div className="stat-icon">
           <svg
@@ -51,6 +61,7 @@ export default function DashboardRightSection() {
         statTitle="Pending Orders"
         statValue="7"
         statChange="3 buy, 4 sell"
+        classNameList={nameList}
       >
         <div className="stat-icon">
           <svg
@@ -71,6 +82,7 @@ export default function DashboardRightSection() {
         statTitle="Active Assets"
         statValue="12"
         statChange="Across 4 wallets"
+        classNameList={nameList}
       >
         <div className="stat-icon">
           <svg

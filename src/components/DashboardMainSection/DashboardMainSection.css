@@ -21,16 +21,3 @@
     scrollbar-width: thin;
     scrollbar-color: var(--accent-copper) var(--bg-primary);
 }
-
-.content-wrapper {
-    display: grid;
-    grid-template-columns: 1fr 280px;
-    gap: 24px;
-    margin-bottom: 24px;
-}
-
-.content-left {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-}

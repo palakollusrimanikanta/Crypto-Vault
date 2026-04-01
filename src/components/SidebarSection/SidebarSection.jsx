@@ -2,14 +2,49 @@ import Logo from "../Logo/Logo";
 import SidebarFooter from "../SidebarFooter/SidebarFooter";
 import "./SidebarSection.css";
 import SidebarMenu from "../SidebarMenu/SidebarMenu";
+import { useState } from "react";
 
-export default function SidebarSection() {
+export default function SidebarSection({ menuHandler }) {
+  const [dashboardClassName, setDashboardClassName] =
+    useState("nav-item active");
+  const [marketsClassName, setMarketsClassName] = useState("nav-item");
+  const [walletClassName, setWalletClassName] = useState("nav-item");
+  const [settingsClassName, setSettingsClassName] = useState("nav-item");
+
+  const handleMenuChange = (item) => {
+    if (item === "dashboard") {
+      setDashboardClassName("nav-item active");
+      setMarketsClassName("nav-item");
+      setWalletClassName("nav-item");
+      setSettingsClassName("nav-item");
+    } else if (item === "markets") {
+      setDashboardClassName("nav-item");
+      setMarketsClassName("nav-item active");
+      setWalletClassName("nav-item");
+      setSettingsClassName("nav-item");
+    } else if (item === "wallet") {
+      setDashboardClassName("nav-item");
+      setMarketsClassName("nav-item");
+      setWalletClassName("nav-item active");
+      setSettingsClassName("nav-item");
+    } else if (item === "settings") {
+      setDashboardClassName("nav-item");
+      setMarketsClassName("nav-item");
+      setWalletClassName("nav-item");
+      setSettingsClassName("nav-item active");
+    }
+    menuHandler(item);
+  };
+
   return (
     <aside className="sidebar" id="sidebar">
       <Logo />
       {/* Main Menu Section */}
       <SidebarMenu sectionTitle="Main Menu">
-        <a href="index.html" className="nav-item active">
+        <a
+          onClick={() => handleMenuChange("dashboard")}
+          className={dashboardClassName}
+        >
           <svg
             className="nav-icon"
             viewBox="0 0 24 24"
@@ -24,7 +59,10 @@ export default function SidebarSection() {
           </svg>
           Dashboard
         </a>
-        <a href="markets.html" className="nav-item">
+        <a
+          onClick={() => handleMenuChange("markets")}
+          className={marketsClassName}
+        >
           <svg
             className="nav-icon"
             viewBox="0 0 24 24"
@@ -36,7 +74,10 @@ export default function SidebarSection() {
           </svg>
           Markets
         </a>
-        <a href="wallet.html" className="nav-item">
+        <a
+          onClick={() => handleMenuChange("wallet")}
+          className={walletClassName}
+        >
           <svg
             className="nav-icon"
             viewBox="0 0 24 24"
@@ -52,7 +93,7 @@ export default function SidebarSection() {
       </SidebarMenu>
       {/* Account Section */}
       <SidebarMenu sectionTitle="Account">
-        <a href="settings.html" className="nav-item">
+        <a onClick={() => handleMenuChange("settings")} className="nav-item">
           <svg
             className="nav-icon"
             viewBox="0 0 24 24"

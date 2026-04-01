@@ -79,3 +79,37 @@
 .stat-change.negative {
     color: var(--loss);
 }
+
+/* Market Stats CSS */
+
+.market-stat {
+    background-color: var(--bg-card);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid var(--border);
+}
+
+.market-stat-label {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.market-stat-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.market-stat-change {
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.market-stat-change.positive {
+    color: var(--gain);
+}
+
+.market-stat-change.negative {
+    color: var(--loss);
+}

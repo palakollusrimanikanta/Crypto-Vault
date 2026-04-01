@@ -7,15 +7,22 @@ export default function ActivityCard({
   statChange,
   children,
   statChangeStatus,
+  classNameList,
 }) {
   return (
     <>
-      <div className={isPrimary ? "stat-card primary" : "stat-card"}>
+      <div
+        className={`${classNameList["statPrimaryClassName"]} ${isPrimary ? "primary" : null}`}
+      >
         {children}
-        <div className="stat-content">
-          <div className="stat-label">{statTitle}</div>
-          <div className="stat-value">{statValue}</div>
-          <div className={`stat-change ${statChangeStatus}`}>{statChange}</div>
+        <div className={classNameList["statContentClassName"]}>
+          <div className={classNameList["statLabelClassName"]}>{statTitle}</div>
+          <div className={classNameList["statValueClassName"]}>{statValue}</div>
+          <div
+            className={`${classNameList["statChangeClassName"]} ${statChangeStatus}`}
+          >
+            {statChange}
+          </div>
         </div>
       </div>
     </>

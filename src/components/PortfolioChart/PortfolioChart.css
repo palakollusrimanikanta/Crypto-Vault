@@ -1,10 +1,4 @@
 /* Charts Grid */
-.charts-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
-}
-
 .card {
     background-color: var(--bg-card);
     border-radius: 14px;
